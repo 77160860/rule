@@ -40,6 +40,7 @@
 +.enaturehome.com
 +.feiwang.cc
 +.findjs.top
++.fmao.eu.org
 +.ggtvb.cc
 +.gh-proxy.com
 +.gh-proxy.org
@@ -52,7 +53,6 @@
 +.istatmenus.app
 +.kdns.fr
 +.libvio.mov
-+.lnh7.com
 +.macked.app
 +.macked.homes
 +.maowushi.com
